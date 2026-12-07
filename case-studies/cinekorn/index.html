@@ -58,6 +58,34 @@
 .about-block p:last-child{margin-bottom:0}
 .about-block .section-label{margin-bottom:.5rem}
 
+/* Evidence-specific framing for the existing Cinekorn media library. */
+.case-card-media{aspect-ratio:16/9}
+.case-card-media .case-cover,
+.case-cover .single-visual,
+.case-cover .workflow-visual,
+.case-cover .pair-visual{min-width:0}
+.case-cover .image-frame{padding:0;min-width:0;min-height:0}
+.case-cover .image-frame img{
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ object-position:top center;
+}
+.case-cover .workflow-visual .image-frame img{object-position:top center}
+.case-cover .pair-visual .image-frame img{object-position:top center}
+.case-cover .logo-frame img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.case-card[href="05-gujarati-platform-fit.html"] .image-frame img{object-position:center}
+.case-card[href="06-kalapi-linkedin.html"] .image-frame img{object-position:center}
+.case-card[href="07-company-linkedin.html"] .image-frame img{object-position:top center}
+.hub-featured-media{aspect-ratio:16/9;overflow:hidden}
+.hub-featured-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+@media(max-width:720px){
+ .case-grid{grid-template-columns:1fr}
+ .case-card-media{aspect-ratio:16/9}
+ .case-cover .image-frame img{max-width:100%}
+}
+
 /* Cinekorn hub polish: screenshot frames fill their crop; logo-only frames stay contained. */
 .case-cover .image-frame{padding:0}
 .case-cover .image-frame img,
@@ -109,7 +137,7 @@
     <h2>Multi-platform film distribution systems</h2>
     <p>Catalogue strategy and distribution across entertainment channels and professional platforms</p>
   </div>
-  <div class="hub-featured-media"><img src="../../media/cinekorn/cinekorn-linkedin-page.png" alt="Cinekorn Entertainment LinkedIn company page screenshot" loading="eager"></div>
+  <div class="hub-featured-media"><img src="../../media/cinekorn/cinekorhubimag.png" alt="Cinekorn Entertainment YouTube channel, catalogue distribution presence" loading="eager"></div>
 </section>
 <header class="case-hero">
 <p class="eyebrow">Company hub · Jan 2026 to Present</p>
@@ -134,9 +162,9 @@
 <section id="cases">
 <p class="section-label">Case studies</p>
 <div class="case-grid">
-<a class="case-card" href="04-gujarati-system.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 04 / 07</span></div><div class="multi-visual"><div class="identity-row"><div class="logo-frame"><img src="../../media/cinekorn/logo-gujarati.png" alt="Gujarati channel identity" loading="lazy"></div><div class="logo-frame"><img src="../../media/cinekorn/logo-gujarati-shorts.png" alt="Gujarati Shorts channel identity" loading="lazy"></div><span class="connector">ONE CATALOGUE<br>→ MULTIPLE FORMATS</span></div><div class="evidence-row"><div class="image-frame"><img src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original versus rerelease evidence" loading="lazy"></div><div class="image-frame"><img src="../../media/cinekorn/rakhewal-youtube-analytics.png" alt="Rakhewal YouTube analytics evidence" loading="lazy"></div></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">ONE FILM / MULTIPLE FORMATS</div><h2>Gujarati multi-format distribution</h2></div><div class="case-cover-mark">04</div></div></div></div><div class="case-card-body"><h3>Gujarati multi-format distribution</h3><p>One packaging system across full, parts, Shorts, and social for named Gujarati titles</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="06-kalapi-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 06 / 07</span></div><div class="editorial-visual"><div class="image-frame lead"><img src="../../media/cinekorn/kalapi-articles.png" alt="Kalapi articles feed" loading="lazy"></div><div class="image-frame inset"><img src="../../media/cinekorn/kalapi-profile2.png" alt="Kalapi profile screenshot" loading="lazy"><span class="image-label">PROFILE</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FOUNDER / EDITORIAL CONTENT</div><h2>Kalapi LinkedIn</h2></div><div class="case-cover-mark">06</div></div></div></div><div class="case-card-body"><h3>Kalapi LinkedIn</h3><p>Founder LinkedIn as a distinct distribution voice</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="07-company-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 07 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/cinekorn-linkedin-page.png" alt="Cinekorn company LinkedIn page" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">COMPANY BRAND COMMUNICATION</div><h2>Company LinkedIn</h2></div><div class="case-cover-mark">07</div></div></div></div><div class="case-card-body"><h3>Company LinkedIn</h3><p>Company LinkedIn under sole ownership from 13 Apr 2026</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="04-gujarati-system.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 04 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original versus rerelease comparison evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">ONE FILM / MULTIPLE FORMATS</div><h2>Gujarati multi-format distribution</h2></div><div class="case-cover-mark">04</div></div></div></div><div class="case-card-body"><h3>Gujarati multi-format distribution</h3><p>One packaging system across full, parts, Shorts, and social for named Gujarati titles</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="06-kalapi-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 06 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/kalapi-profile2.png" alt="Kalapi founder LinkedIn profile evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FOUNDER / EDITORIAL CONTENT</div><h2>Kalapi LinkedIn</h2></div><div class="case-cover-mark">06</div></div></div></div><div class="case-card-body"><h3>Kalapi LinkedIn</h3><p>Founder LinkedIn as a distinct distribution voice</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="07-company-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 07 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/company-li-highlights.png" alt="Cinekorn company LinkedIn highlights and performance evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">COMPANY BRAND COMMUNICATION</div><h2>Company LinkedIn</h2></div><div class="case-cover-mark">07</div></div></div></div><div class="case-card-body"><h3>Company LinkedIn</h3><p>Company LinkedIn under sole ownership from 13 Apr 2026</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="03-movies-catalog.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 03 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-movie.png" alt="Movies YouTube screenshot" loading="lazy"><span class="image-label">MOVIES</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-cineplex.png" alt="Cineplex YouTube screenshot" loading="lazy"><span class="image-label">CINEPLEX</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">CATALOGUE / DISTRIBUTION</div><h2>Movies catalogue operations</h2></div><div class="case-cover-mark">03</div></div></div></div><div class="case-card-body"><h3>Movies catalogue operations</h3><p>Movies vs Cineplex catalogue jobs and tenure-safe reporting</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="05-gujarati-platform-fit.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 05 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-fb-a.png" alt="Facebook content overview" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FACEBOOK / CONTENT PACKAGING</div><h2>Platform fit and packaging tests</h2></div><div class="case-cover-mark">05</div></div></div></div><div class="case-card-body"><h3>Platform fit and packaging tests</h3><p>Platform cuts and thumbnail tests on Gujarati titles</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="02-telugu-kannada.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 02 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-telugu.png" alt="Telugu YouTube Studio screenshot" loading="lazy"><span class="image-label">TELUGU</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-kannada.png" alt="Kannada YouTube Studio screenshot" loading="lazy"><span class="image-label">KANNADA</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">TWO-CHANNEL SYSTEM</div><h2>Telugu and Kannada channel systems</h2></div><div class="case-cover-mark">02</div></div></div></div><div class="case-card-body"><h3>Telugu and Kannada channel systems</h3><p>Separate Telugu and Kannada catalogue systems</p><span class="read">Read full case study</span></div></a>
