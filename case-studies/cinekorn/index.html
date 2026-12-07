@@ -14,7 +14,7 @@
 .case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin:1.5rem 0 2rem}
 .case-card{display:flex;flex-direction:column;background:#fff;border:1px solid #E8E2D8;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 8px 30px rgba(20,20,20,.06);transition:transform .25s ease,box-shadow .25s ease}
 .case-card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(20,20,20,.1)}
-.case-card-media{aspect-ratio:16/9;background:#f7f3ec;overflow:hidden}
+.case-card-media{aspect-ratio:auto;background:#f7f3ec;overflow:hidden}
 .case-cover{--paper:#f7f3ec;--ink:#282521;--muted:#746e65;--terra:#b96850;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;min-height:0;overflow:hidden;padding:clamp(10px,1.35vw,16px);border:1px solid #ded4c8;background:linear-gradient(135deg,#f3eee5,#e9dfd4);color:var(--ink);box-shadow:0 8px 22px rgba(50,38,26,.06)}
 .case-cover::after{content:"";position:absolute;z-index:0;inset:0;pointer-events:none;background:linear-gradient(125deg,transparent 45%,rgba(185,104,80,.08) 100%)}
 .case-cover>*{position:relative;z-index:1}
@@ -59,7 +59,7 @@
 .about-block .section-label{margin-bottom:.5rem}
 
 /* Evidence-specific framing for the existing Cinekorn media library. */
-.case-card-media{aspect-ratio:16/9}
+.case-card-media{aspect-ratio:auto;}
 .case-card-media .case-cover,
 .case-cover .single-visual,
 .case-cover .workflow-visual,
@@ -78,11 +78,11 @@
 .case-card[href="05-gujarati-platform-fit.html"] .image-frame img{object-position:center}
 .case-card[href="06-kalapi-linkedin.html"] .image-frame img{object-position:center}
 .case-card[href="07-company-linkedin.html"] .image-frame img{object-position:top center}
-.hub-featured-media{aspect-ratio:16/9;overflow:hidden}
+.hub-featured-media{aspect-ratio:auto;overflow:hidden}
 .hub-featured-media img{display:block;width:100%;height:100%;object-position:center top}
 @media(max-width:720px){
  .case-grid{grid-template-columns:1fr}
- .case-card-media{aspect-ratio:16/9}
+ .case-card-media{aspect-ratio:auto;}
  .case-cover .image-frame img{max-width:100%}
 }
 
@@ -95,7 +95,7 @@
 .case-cover .single-visual .image-frame{padding:0}
 .case-cover .editorial-visual .lead,
 .case-cover .editorial-visual .inset{padding:0}
-.hub-featured-media{aspect-ratio:16/9}
+.hub-featured-media{aspect-ratio:auto;}
 .hub-featured-media img{object-position:top center}
 .about-block .audience-split{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem .9rem;margin:.35rem 0 0;padding:0}
 .about-block .audience-split li{padding:.65rem .75rem;border:1px solid #E8E2D8;border-radius:10px;background:#faf8f5;color:#3a3a3a;font-size:.88rem;line-height:1.45}
