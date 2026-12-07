@@ -57,6 +57,30 @@
 .about-block p{font-size:.95rem;color:#3a3a3a;line-height:1.65;margin:0 0 .85rem}
 .about-block p:last-child{margin-bottom:0}
 .about-block .section-label{margin-bottom:.5rem}
+
+/* Cinekorn hub polish: screenshot frames fill their crop; logo-only frames stay contained. */
+.case-cover .image-frame{padding:0}
+.case-cover .image-frame img,
+.case-card-media .case-cover img{object-fit:cover;object-position:top center}
+.case-cover .logo-frame img{object-fit:contain;object-position:center}
+.case-cover .evidence-row .image-frame{padding:0}
+.case-cover .single-visual .image-frame{padding:0}
+.case-cover .editorial-visual .lead,
+.case-cover .editorial-visual .inset{padding:0}
+.hub-featured-media{aspect-ratio:16/9}
+.hub-featured-media img{object-fit:cover;object-position:top center}
+.about-block .audience-split{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem .9rem;margin:.35rem 0 0;padding:0}
+.about-block .audience-split li{padding:.65rem .75rem;border:1px solid #E8E2D8;border-radius:10px;background:#faf8f5;color:#3a3a3a;font-size:.88rem;line-height:1.45}
+.about-block .audience-split strong{display:block;color:#282521;margin-bottom:.12rem}
+@media(max-width:720px){
+ .case-grid{grid-template-columns:1fr}
+ .case-cover-top{font-size:9px}
+ .case-cover-tag{font-size:9px}
+ .case-cover h2{font-size:18px}
+ .case-cover-mark{font-size:34px}
+ .about-block .audience-split{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
@@ -82,40 +106,41 @@
   </div>
   <p class="hub-featured-label">Featured Work</p>
   <div class="hub-featured-copy">
-    <h2>Film distribution at portfolio scale</h2>
-    <p>Film catalogue and multi-channel distribution work</p>
+    <h2>Multi-platform film distribution systems</h2>
+    <p>Catalogue strategy and distribution across entertainment channels and professional platforms</p>
   </div>
-  <div class="hub-featured-media"><img src="../../media/cinekorn/cinekorn-linkedin-page.png" alt="Kalapi LinkedIn analytics evidence" loading="eager"></div>
+  <div class="hub-featured-media"><img src="../../media/cinekorn/cinekorn-linkedin-page.png" alt="Cinekorn Entertainment LinkedIn company page screenshot" loading="eager"></div>
 </section>
 <header class="case-hero">
 <p class="eyebrow">Company hub · Jan 2026 to Present</p>
 <h1>Cinekorn Entertainment</h1>
-<p class="lede">Multi-account distribution across YouTube, Facebook, and LinkedIn. Case studies separate existing catalogue performance from work published during tenure.</p>
+<p class="lede">Multi-account distribution systems across YouTube, Facebook, and LinkedIn. Each case separates catalogue history from work run during tenure.</p>
 </header>
 
 <section class="about-block" id="about">
 <p class="section-label">About the company & role</p>
-<h2>Film distribution at portfolio scale</h2>
-<p>Cinekorn Entertainment is a Mumbai-based film distribution, production, and content syndication company. The business spans theatrical, satellite, and OTT pathways across Bollywood, South Indian, regional (including Gujarati and Marathi), and Hollywood titles - with a large digital footprint on YouTube and social.</p>
-<p>As Senior Social Media Manager I own digital movie content strategy, multi-platform distribution and revenue operations, and LinkedIn for both the company and the founder. The work is not one channel playbook; it is a system across accounts that must stay honest about legacy catalogue versus tenure publishing.</p>
-
-<h2>Audience is not the same on every channel</h2>
-<p><strong>Cinekorn Gujarati</strong> serves a regional Gujarati-speaking audience. Format, language, and release design (full film, parts, Shorts, Facebook cuts) follow how that audience actually watches - including phone-first and serialised habits - rather than copying a national Hindi feed.</p>
-<p><strong>Cinekorn Movies and Cinekorn Cineplex</strong> pull a mixed audience that comes for South and Bollywood catalogue viewing. Strategy there is catalogue operations: what to publish, how to title and package, and how to separate lifetime archive performance from work shipped during tenure.</p>
-<p><strong>Telugu and Kannada</strong> run under tighter catalog and quality constraints; judgment is about what is worth activating, not forcing volume. <strong>LinkedIn</strong> (founder and company) is a professional narrative surface - different intent from entertainment YouTube entirely.</p>
-<p>One licensed film can feed several of these audiences when distribution is designed on purpose. That is the strategic difference between uploading content and operating a content system.</p>
+<h2>About</h2>
+<p>Cinekorn Entertainment is a Mumbai film distribution and content company. As Sr. Social Media Manager I run digital catalogue strategy, multi-platform distribution, and LinkedIn for the company and founder.</p>
+<p>The job is to treat each surface as its own system: what to publish, how to package it, and how to report tenure work without mixing it into lifetime channel totals.</p>
+<h2>Audience split</h2>
+<ul class="audience-split">
+<li><strong>Gujarati</strong> Regional film audience; full films, parts, Shorts, and social cuts</li>
+<li><strong>Movies & Cineplex</strong> South/Bollywood catalogue; different mix per channel</li>
+<li><strong>Telugu & Kannada</strong> Language-specific catalogue systems</li>
+<li><strong>LinkedIn</strong> Founder voice and company distribution desk, not entertainment YouTube</li>
+</ul>
 </section>
 
 <section id="cases">
 <p class="section-label">Case studies</p>
 <div class="case-grid">
-<a class="case-card" href="01-data-tooling.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 01 / 07</span></div><div class="workflow-visual"><div class="image-frame primary"><img src="../../media/cinekorn/case-01-colab.png" alt="Google Colab workflow screenshot" loading="lazy"></div><div class="side-note"><span>CASE 01</span><span class="vertical-rule"></span><span>ACTUAL WORKFLOW</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">WORKFLOW / SYSTEM</div><h2>Data bottleneck and AI-assisted tooling</h2></div><div class="case-cover-mark">01</div></div></div></div><div class="case-card-body"><h3>Data bottleneck and AI-assisted tooling</h3><p>Using an AI-assisted Python workflow to classify 6,000 to 8,000 rows.</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="02-telugu-kannada.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 02 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-telugu.png" alt="Telugu YouTube Studio screenshot" loading="lazy"><span class="image-label">TELUGU</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-kannada.png" alt="Kannada YouTube Studio screenshot" loading="lazy"><span class="image-label">KANNADA</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">TWO-CHANNEL SYSTEM</div><h2>Telugu and Kannada channel systems</h2></div><div class="case-cover-mark">02</div></div></div></div><div class="case-card-body"><h3>Telugu and Kannada channel systems</h3><p>Regional channels with quality-aware catalogue selection and packaging.</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="03-movies-catalog.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 03 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-movie.png" alt="Movies YouTube screenshot" loading="lazy"><span class="image-label">MOVIES</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-cineplex.png" alt="Cineplex YouTube screenshot" loading="lazy"><span class="image-label">CINEPLEX</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">CATALOGUE / DISTRIBUTION</div><h2>Movies catalogue operations</h2></div><div class="case-cover-mark">03</div></div></div></div><div class="case-card-body"><h3>Movies catalogue operations</h3><p>Movies and Cineplex catalogue: tenure math and mixed-channel operations.</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="04-gujarati-system.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 04 / 07</span></div><div class="multi-visual"><div class="identity-row"><div class="logo-frame"><img src="../../media/cinekorn/logo-gujarati.png" alt="Gujarati channel identity" loading="lazy"></div><div class="logo-frame"><img src="../../media/cinekorn/logo-gujarati-shorts.png" alt="Gujarati Shorts channel identity" loading="lazy"></div><span class="connector">ONE CATALOGUE<br>→ MULTIPLE FORMATS</span></div><div class="evidence-row"><div class="image-frame"><img src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original versus rerelease evidence" loading="lazy"></div><div class="image-frame"><img src="../../media/cinekorn/rakhewal-youtube-analytics.png" alt="Rakhewal YouTube analytics evidence" loading="lazy"></div></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">ONE FILM / MULTIPLE FORMATS</div><h2>Gujarati multi-format distribution</h2></div><div class="case-cover-mark">04</div></div></div></div><div class="case-card-body"><h3>Gujarati multi-format distribution</h3><p>One-title release lifecycle, platform-fit formats, and rotated publishing.</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="05-gujarati-platform-fit.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 05 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-fb-a.png" alt="Facebook content overview" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FACEBOOK / CONTENT PACKAGING</div><h2>Platform fit and packaging tests</h2></div><div class="case-cover-mark">05</div></div></div></div><div class="case-card-body"><h3>Platform fit and packaging tests</h3><p>Ventilator YT vs FB cuts; raw vs polished thumbnails on Radha Tara and Amar Prem.</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="06-kalapi-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 06 / 07</span></div><div class="editorial-visual"><div class="image-frame lead"><img src="../../media/cinekorn/kalapi-articles.png" alt="Kalapi articles feed" loading="lazy"></div><div class="image-frame inset"><img src="../../media/cinekorn/kalapi-profile2.png" alt="Kalapi profile screenshot" loading="lazy"><span class="image-label">PROFILE</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FOUNDER / EDITORIAL CONTENT</div><h2>Kalapi LinkedIn</h2></div><div class="case-cover-mark">06</div></div></div></div><div class="case-card-body"><h3>Kalapi LinkedIn</h3><p>Founder LinkedIn system owned from 31 March 2026.</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="07-company-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 07 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/cinekorn-linkedin-page.png" alt="Cinekorn company LinkedIn page" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">COMPANY BRAND COMMUNICATION</div><h2>Company LinkedIn</h2></div><div class="case-cover-mark">07</div></div></div></div><div class="case-card-body"><h3>Company LinkedIn</h3><p>Company LinkedIn system owned from 13 April 2026.</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="03-movies-catalog.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 03 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-movie.png" alt="Movies YouTube screenshot" loading="lazy"><span class="image-label">MOVIES</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-cineplex.png" alt="Cineplex YouTube screenshot" loading="lazy"><span class="image-label">CINEPLEX</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">CATALOGUE / DISTRIBUTION</div><h2>Movies catalogue operations</h2></div><div class="case-cover-mark">03</div></div></div></div><div class="case-card-body"><h3>Movies catalogue operations</h3><p>Movies and Cineplex catalogue: tenure math and mixed-channel operations.</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="05-gujarati-platform-fit.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 05 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-fb-a.png" alt="Facebook content overview" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FACEBOOK / CONTENT PACKAGING</div><h2>Platform fit and packaging tests</h2></div><div class="case-cover-mark">05</div></div></div></div><div class="case-card-body"><h3>Platform fit and packaging tests</h3><p>Ventilator YT vs FB cuts; raw vs polished thumbnails on Radha Tara and Amar Prem.</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="02-telugu-kannada.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 02 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-telugu.png" alt="Telugu YouTube Studio screenshot" loading="lazy"><span class="image-label">TELUGU</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-kannada.png" alt="Kannada YouTube Studio screenshot" loading="lazy"><span class="image-label">KANNADA</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">TWO-CHANNEL SYSTEM</div><h2>Telugu and Kannada channel systems</h2></div><div class="case-cover-mark">02</div></div></div></div><div class="case-card-body"><h3>Telugu and Kannada channel systems</h3><p>Regional channels with quality-aware catalogue selection and packaging.</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="01-data-tooling.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 01 / 07</span></div><div class="workflow-visual"><div class="image-frame primary"><img src="../../media/cinekorn/case-01-colab.png" alt="Google Colab workflow screenshot" loading="lazy"></div><div class="side-note"><span>CASE 01</span><span class="vertical-rule"></span><span>ACTUAL WORKFLOW</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">WORKFLOW / SYSTEM</div><h2>Data bottleneck and AI-assisted tooling</h2></div><div class="case-cover-mark">01</div></div></div></div><div class="case-card-body"><h3>Data bottleneck and AI-assisted tooling</h3><p>Using an AI-assisted Python workflow to classify 6,000 to 8,000 rows.</p><span class="read">Read full case study</span></div></a>
 </div>
 </section>
 </main>
