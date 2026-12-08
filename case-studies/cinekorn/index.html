@@ -293,6 +293,103 @@
   .cinekorn-hub-page .case-cover .pair-visual{gap:8px}
 }
 
+
+/* Final cover-density pass: natural image ratios, minimal frame chrome, no reserved media bands. */
+.cinekorn-hub-page .case-card-media{
+  aspect-ratio:auto;
+  height:auto;
+  min-height:0;
+  overflow:hidden;
+  background:#f7f3ec;
+}
+.cinekorn-hub-page .case-cover{
+  height:auto;
+  min-height:0;
+  justify-content:flex-start;
+  gap:clamp(6px,.7vw,8px);
+  padding:clamp(8px,1vw,11px);
+  background:linear-gradient(135deg,#f7f3ec 0%,#f1e9df 100%);
+}
+.cinekorn-hub-page .case-cover .pair-visual{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:6px;
+  width:100%;
+  flex:none;
+  min-height:0;
+  padding:0;
+  margin:0;
+}
+.cinekorn-hub-page .case-cover .pair-visual .image-frame,
+.cinekorn-hub-page .case-cover .single-visual .image-frame,
+.cinekorn-hub-page .case-cover .workflow-visual .image-frame{
+  display:block;
+  position:relative;
+  width:100%;
+  height:auto;
+  min-height:0;
+  padding:0;
+  margin:0;
+  border:0;
+  overflow:hidden;
+  background:#f7f3ec;
+}
+.cinekorn-hub-page .case-cover .pair-visual .image-frame img,
+.cinekorn-hub-page .case-cover .single-visual .image-frame img,
+.cinekorn-hub-page .case-cover .workflow-visual .image-frame img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:unset;
+  vertical-align:top;
+}
+.cinekorn-hub-page .case-cover .single-visual{
+  display:block;
+  flex:none;
+  min-height:0;
+  width:100%;
+  padding:0;
+  margin:0;
+}
+.cinekorn-hub-page .case-cover .workflow-visual{
+  display:block;
+  flex:none;
+  min-height:0;
+  width:100%;
+  padding:0;
+  margin:0;
+}
+.cinekorn-hub-page .case-cover .workflow-visual .primary{
+  display:block;
+  width:100%;
+  height:auto;
+  padding:0;
+}
+.cinekorn-hub-page .case-cover .image-label{
+  left:4px;
+  bottom:4px;
+  padding:2px 5px;
+  font-size:8px;
+  line-height:1.1;
+  background:rgba(247,243,236,.94);
+}
+.cinekorn-hub-page .case-cover-bottom{
+  padding-top:6px;
+}
+.cinekorn-hub-page .hub-featured-media img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+}
+@media(max-width:720px){
+  .cinekorn-hub-page .case-grid{grid-template-columns:1fr}
+  .cinekorn-hub-page .case-cover{padding:clamp(8px,1vw,11px)}
+  .cinekorn-hub-page .case-cover .pair-visual{gap:6px}
+}
+
 </style>
 </head>
 <body class="cinekorn-hub-page">
@@ -348,9 +445,9 @@
 <div class="case-grid">
 <a class="case-card" href="04-gujarati-system.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 01 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original versus rerelease comparison evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">ONE FILM / MULTIPLE FORMATS</div><h2>Gujarati multi-format distribution</h2></div><div class="case-cover-mark">01</div></div></div></div><div class="case-card-body"><p>One packaging system across full, parts, Shorts, and social for named Gujarati titles</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="06-kalapi-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 02 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/kalapi-profile2.png" alt="Kalapi founder LinkedIn profile evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FOUNDER / EDITORIAL CONTENT</div><h2>Kalapi LinkedIn</h2></div><div class="case-cover-mark">02</div></div></div></div><div class="case-card-body"><p>Founder LinkedIn as a distinct distribution voice</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="07-company-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 03 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/company-li-highlights.png" alt="Cinekorn company LinkedIn highlights and performance evidence" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">COMPANY BRAND COMMUNICATION</div><h2>Company LinkedIn</h2></div><div class="case-cover-mark">03</div></div></div></div><div class="case-card-body"><p>Company LinkedIn under sole ownership from 13 Apr 2026</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="07-company-linkedin.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 03 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-cover-page-linkedin%20(2).png" alt="Cinekorn company LinkedIn cover" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">COMPANY BRAND COMMUNICATION</div><h2>Company LinkedIn</h2></div><div class="case-cover-mark">03</div></div></div></div><div class="case-card-body"><p>Company LinkedIn under sole ownership from 13 Apr 2026</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="03-movies-catalog.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 04 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-movie.png" alt="Movies YouTube screenshot" loading="lazy"><span class="image-label">MOVIES</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-cineplex.png" alt="Cineplex YouTube screenshot" loading="lazy"><span class="image-label">CINEPLEX</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">CATALOGUE / DISTRIBUTION</div><h2>Movies catalogue operations</h2></div><div class="case-cover-mark">04</div></div></div></div><div class="case-card-body"><p>Movies vs Cineplex catalogue jobs and tenure-safe reporting</p><span class="read">Read full case study</span></div></a>
-<a class="case-card" href="05-gujarati-platform-fit.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 05 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-fb-a.png" alt="Facebook content overview" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FACEBOOK / CONTENT PACKAGING</div><h2>Platform fit and packaging tests</h2></div><div class="case-cover-mark">05</div></div></div></div><div class="case-card-body"><p>Platform cuts and thumbnail tests on Gujarati titles</p><span class="read">Read full case study</span></div></a>
+<a class="case-card" href="05-gujarati-platform-fit.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 05 / 07</span></div><div class="single-visual"><div class="image-frame"><img src="../../media/cinekorn/ck-fb-a%20-%20Edited.png" alt="Facebook packaging and platform-fit cover" loading="lazy"></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">FACEBOOK / CONTENT PACKAGING</div><h2>Platform fit and packaging tests</h2></div><div class="case-cover-mark">05</div></div></div></div><div class="case-card-body"><p>Platform cuts and thumbnail tests on Gujarati titles</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="02-telugu-kannada.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 06 / 07</span></div><div class="pair-visual"><div class="image-frame"><img src="../../media/cinekorn/yt-telugu.png" alt="Telugu YouTube Studio screenshot" loading="lazy"><span class="image-label">TELUGU</span></div><div class="image-frame"><img src="../../media/cinekorn/yt-kannada.png" alt="Kannada YouTube Studio screenshot" loading="lazy"><span class="image-label">KANNADA</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">TWO-CHANNEL SYSTEM</div><h2>Telugu and Kannada channel systems</h2></div><div class="case-cover-mark">06</div></div></div></div><div class="case-card-body"><p>Separate Telugu and Kannada catalogue systems</p><span class="read">Read full case study</span></div></a>
 <a class="case-card" href="01-data-tooling.html"><div class="case-card-media"><div class="case-cover"><div class="case-cover-top"><span>CINEKORN ENTERTAINMENT</span><span>CASE 07 / 07</span></div><div class="workflow-visual"><div class="image-frame primary"><img src="../../media/cinekorn/case-01-colab.png" alt="Google Colab workflow screenshot" loading="lazy"></div><div class="side-note"><span>CASE 07</span><span class="vertical-rule"></span><span>ACTUAL WORKFLOW</span></div></div><div class="case-cover-bottom"><div><div class="case-cover-tag">WORKFLOW / SYSTEM</div><h2>Data bottleneck and AI-assisted tooling</h2></div><div class="case-cover-mark">07</div></div></div></div><div class="case-card-body"><p>AI-assisted classification so large title lists could actually ship</p><span class="read">Read full case study</span></div></a>
 </div>
