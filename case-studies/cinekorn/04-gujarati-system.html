@@ -79,6 +79,71 @@
 }
 @media(prefers-reduced-motion:reduce){.case04-title-card{transition:none}}
 
+
+/* Case 04 UX remaster: unify proof, surfaces and hierarchy. */
+.case04-format-strip{gap:.45rem;padding:.45rem;background:#eee7dc;border:1px solid #e2d6c7}
+.case04-format-step{border:1px solid transparent;border-radius:9px;min-height:132px;padding:1rem;background:#faf7f1}
+.case04-format-step+.case04-format-step{border-left:0}
+.case04-format-step--lead{background:#fff;border:2px solid #c2410c;box-shadow:inset 0 3px 0 #c2410c}
+.case04-format-step--lead .case04-step-no{font-weight:700}
+.case04-network-wrap{max-width:510px;margin:.8rem auto 1.35rem}
+.case04-network{padding:.8rem .85rem .85rem;background:#fcfaf6;border-color:#e9e1d7}
+.case04-network-title{min-width:96px;padding:.42rem 1rem;font-size:.86rem}
+.case04-network-connector{position:relative;height:26px;margin:0 12.5%;border-top:1px solid #d6a28a;top:13px}
+.case04-network-connector span{position:absolute;left:50%;top:-13px;height:26px;border-left:1px solid #d6a28a}
+.case04-network-surfaces{position:relative;gap:.4rem}
+.case04-network-surfaces li{font-size:.7rem;padding:.48rem .28rem;border-color:#e9e1d7}
+.case04-network-caption{font-size:.76rem;color:#82796f;margin-top:.55rem}
+.case04-strategy-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.35rem 0 0}
+.case04-strategy-notes>div{padding:1rem 1.05rem;border:1px solid #e8e0d6;border-radius:12px;background:#fff}
+.case04-strategy-notes>div:last-child{grid-column:1/-1}
+.case04-strategy-notes h3{margin:0 0 .4rem;font-size:.95rem}
+.case04-strategy-notes p{margin:0;font-size:.87rem;line-height:1.58}
+.case04-reels-note{margin:.85rem 0 0;color:#655e55;font-size:.84rem}
+.case04-account-block{margin-top:1.15rem;padding-top:.75rem}
+.case04-account-block .section-label{font-size:.7rem}
+.case04-account-block .account-row{margin:.55rem 0 0;gap:.5rem}
+.case04-account-block .account-chip{padding:.48rem .75rem;font-size:.78rem;box-shadow:none}
+.case04-title-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.case04-title-card{box-shadow:none;border-radius:11px;padding:1rem}
+.case04-title-card:hover,.case04-title-card:focus-visible{box-shadow:0 5px 15px rgba(20,20,20,.06)}
+.case04-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.case04-evidence-card,.case04-surface-card{min-width:0;padding:1rem;border:1px solid #e8e0d6;border-radius:12px;background:#fff}
+.case04-evidence-label{margin:0 0 .4rem;color:#a83a10;font-size:.68rem;font-weight:700;letter-spacing:.09em;line-height:1.4}
+.case04-evidence-card>p:not(.case04-evidence-label),.case04-surface-card>p:not(.case04-evidence-label){margin:.2rem 0 .75rem;color:#514b44;font-size:.84rem;line-height:1.52}
+.case04-evidence-card .figure,.case04-surface-card .figure{margin:.7rem 0 0}
+.case04-evidence-card .figure img,.case04-surface-card .figure img{display:block;width:100%;max-height:300px;object-fit:contain;border-radius:7px;background:#f5f1eb}
+.case04-evidence-card .figure figcaption,.case04-surface-card .figure figcaption{padding-top:.45rem;font-size:.72rem;line-height:1.4}
+.case04-evidence-card--text{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.case04-evidence-card--text a{margin-top:.25rem;color:#a9360a;font-size:.82rem;font-weight:700}
+.case04-surface-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.case04-surface-card h3{margin:.15rem 0 .45rem;font-size:1.02rem;line-height:1.3}
+.case04-channel-figure{max-width:850px;margin:1rem auto 0}
+.case04-channel-figure img{max-height:460px;object-fit:contain;background:#f5f1eb;border-radius:8px}
+.case04-results-list{margin:.8rem 0 1rem;padding-left:1.25rem}
+.case04-results-list li{padding:.25rem 0;color:#3f3a34;line-height:1.55}
+.case04-case05-note{margin-top:1rem;padding:.85rem 1rem;border-left:3px solid #c2410c;background:#faf7f1;border-radius:0 9px 9px 0;font-size:.88rem;line-height:1.5}
+@media(max-width:760px){
+.case04-format-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
+.case04-format-step{min-height:116px;padding:.85rem .75rem}
+.case04-format-step+.case04-format-step{border-left:1px solid transparent}
+.case04-network-wrap{max-width:100%;margin:.75rem 0 1.2rem}
+.case04-network{padding:.75rem .55rem}
+.case04-network-surfaces{gap:.25rem}
+.case04-network-surfaces li{font-size:.66rem;padding:.45rem .12rem;overflow-wrap:anywhere}
+.case04-title-grid,.case04-evidence-grid,.case04-surface-grid{grid-template-columns:1fr}
+.case04-strategy-notes{grid-template-columns:1fr;gap:.7rem}
+.case04-strategy-notes>div:last-child{grid-column:auto}
+.case04-evidence-card .figure img,.case04-surface-card .figure img{max-height:280px}
+}
+@media(max-width:520px){
+.case04-format-step{min-height:108px;padding:.75rem .65rem}
+.case04-format-step h3{font-size:.88rem}
+.case04-format-step p{font-size:.72rem}
+.case04-network-surfaces li{font-size:.62rem}
+.case04-account-block .account-chip{font-size:.73rem;padding:.42rem .62rem}
+}
+
 </style>
 </head>
 <body>
@@ -97,60 +162,72 @@
 <p class="lede">I planned each Gujarati title across full viewing, serialised parts, discovery clips, and regional social surfaces. The format changed with the viewing job, not just the platform.</p>
 <div class="case04-hero-chips" aria-label="Case scope"><span>Parts-led packaging</span><span>Shorts / FB / Reels</span><span>Sole operator, excluding edits</span><span>4 named titles</span></div>
 </header>
-<section class="section" id="context"><p class="section-label">Context</p><h2>Gujarati catalogue, more than one viewing habit</h2>
-<p>Cinekorn Gujarati serves viewers who move between complete films, episodic phone viewing, short-form discovery, and regional social feeds. My role was Sr. Social Media Manager at Cinekorn Entertainment (January 2026 to present). I was the sole operator for this Gujarati distribution work during the working period. An editor handled cuts; I owned strategy, metadata and titles, parts and playlist planning, the Shorts and Facebook and Reels plan, publishing, and analytics.</p></section>
+
+<section class="section" id="context"><p class="section-label">Context</p><h2>One catalogue, different viewing habits</h2>
+<p>Cinekorn Gujarati viewers move between complete films, episodic phone viewing, short-form discovery, and regional social feeds. As Sr. Social Media Manager at Cinekorn Entertainment (January 2026 to present), I ran this Gujarati distribution work as the sole operator during the working period. An editor handled cuts only; I owned strategy, metadata, parts and playlist planning, publishing, and analytics.</p></section>
+
 <section class="section" id="problem"><p class="section-label">Problem</p><h2>A repeated full-film upload was not a distribution plan</h2>
-<p>A single full-film path leaves other viewing occasions unused. Repeating the same full film as another upload also creates weak inventory: the platform has little new reason to distribute a duplicate or near-duplicate, and the audience is being asked to watch the same complete film again as if it were new.</p></section>
+<p>Another full-film upload can create weak duplicate or near-duplicate inventory without giving viewers a new reason to return. The opportunity was to give the same title distinct viewing roles instead of simply repeating the complete film.</p></section>
+
 <section class="section" id="strategy"><p class="section-label">Strategy</p><h2>Give every format a clear job</h2>
-<p>For these four titles, YouTube was planned around serialised parts rather than another full-film upload as the growth path. Shorts, Facebook, and Reels sat under the same release plan, with each surface given its own role.</p>
+<p>I planned YouTube around serialised parts rather than another full-film upload as the growth path. Shorts, Facebook, and Reels sat under the same release plan, with each surface given its own role.</p>
 <div class="case04-format-strip" aria-label="Format plan from complete viewing through regional social reach">
 <div class="case04-format-step"><span class="case04-step-no">01</span><h3>Full release</h3><p>Complete viewing</p></div>
-<div class="case04-format-step"><span class="case04-step-no">02</span><h3>Serialised parts</h3><p>Return sessions</p></div>
+<div class="case04-format-step case04-format-step--lead"><span class="case04-step-no">02</span><h3>Serialised parts</h3><p>Episode-like viewing · return sessions</p></div>
 <div class="case04-format-step"><span class="case04-step-no">03</span><h3>Shorts</h3><p>Discovery</p></div>
-<div class="case04-format-step"><span class="case04-step-no">04</span><h3>Facebook &amp; Reels</h3><p>Regional social reach, with relatable hooks for Tier 2–3 cities and viewers around 30+</p></div>
+<div class="case04-format-step"><span class="case04-step-no">04</span><h3>Facebook &amp; Reels</h3><p>Regional reach · Tier 2–3 · 30+ hooks</p></div>
 </div>
 <div class="case04-network-wrap"><div class="case04-network" aria-label="One title planned across YouTube Parts, Shorts, Facebook, and Reels">
-<div class="case04-network-title">Title</div><div class="case04-network-lines" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-<ul class="case04-network-surfaces"><li>YouTube Parts</li><li>Shorts</li><li>Facebook</li><li>Reels</li></ul></div>
-<p class="case04-network-caption">One title planned across surfaces, not one upload copied everywhere.</p></div>
-<h3>Why parts worked for this catalogue</h3>
-<p><strong>Platform reason:</strong> repeating the same full film creates duplicate or near-duplicate inventory with a weaker distribution reason. Parts give the platform a distinct sequence of uploads rather than another copy of the same full title. That gives the catalogue a clearer way to build viewing and revenue over time.</p>
-<p><strong>Audience reason:</strong> viewers do not necessarily want the same full movie presented again as new. Parts work more like episodes. Someone can watch one sitting at a time, return the next day, and follow a series-shaped experience that suits phone viewing.</p>
-<h3>Release windows and title selection</h3>
-<p>The re-release window, roughly 7–12 months after a fresh release, was both an operating playbook and used on named titles in this case. When inventory was tight, I staggered titles by platform rather than repeating the same film everywhere in the same window. Vikram Thakor catalogue titles that already had an audience were amplified through packaging, not reinvented.</p>
-<p>Instagram Reels was included as a supporting surface. It was not treated as a separate pillar.</p>
+<div class="case04-network-title">Title</div>
+<div class="case04-network-connector" aria-hidden="true"><span></span></div>
+<ul class="case04-network-surfaces"><li>YouTube Parts</li><li>Shorts</li><li>Facebook</li><li>Reels</li></ul>
+</div><p class="case04-network-caption">One title planned across surfaces, not one upload copied everywhere.</p></div>
+<div class="case04-strategy-notes">
+<div><h3>Why parts worked</h3><p><strong>Platform:</strong> Parts created a distinct sequence of uploads instead of another copy of the same full title, giving the catalogue a clearer distribution path.</p></div>
+<div><h3>Why viewers returned</h3><p><strong>Audience:</strong> Parts worked more like episodes. Viewers could watch one sitting at a time, return later, and follow a series-shaped experience suited to phone viewing.</p></div>
+<div><h3>Release window</h3><p>The re-release window, roughly 7–12 months after a fresh release, was an operating playbook used on named titles here. When inventory was tight, I staggered titles by platform rather than repeating the same film everywhere in the same window. Established Vikram Thakor catalogue titles were amplified through packaging, not reinvented.</p></div>
+</div>
+<p class="case04-reels-note">Instagram Reels was a supporting surface within the same plan, not a separate pillar.</p>
 <div class="case04-account-block"><p class="section-label">Accounts</p><div class="account-row">
 <a class="account-chip" href="https://www.youtube.com/c/CinekornGujarati" target="_blank" rel="noopener noreferrer"><img src="../../media/cinekorn/logo-gujarati.png" alt="">Cinekorn Gujarati</a>
 <a class="account-chip" href="https://www.youtube.com/c/CinekornGujarati/shorts" target="_blank" rel="noopener noreferrer"><img src="../../media/cinekorn/logo-gujarati-shorts.png" alt="">Gujarati Shorts</a>
 <a class="account-chip" href="https://www.facebook.com/cinekorngujarati" target="_blank" rel="noopener noreferrer">Facebook · Cinekorn Gujarati</a>
 <a class="account-chip" href="https://www.instagram.com/cinekornent/" target="_blank" rel="noopener noreferrer">Instagram · @cinekornent</a>
-</div></div></section>
+</div></div>
+</section>
+
 <section class="section" id="selected-titles"><p class="section-label">Selected titles</p><h2>Four titles in the system</h2><div class="case04-title-grid">
 <a class="case04-title-card" href="https://www.youtube.com/watch?v=T41r9tjoVw8" target="_blank" rel="noopener noreferrer"><h3>Rakhewal</h3><p>Full release supported by a planned parts-led and social distribution run.</p><span class="open">Open title ↗</span></a>
 <a class="case04-title-card" href="https://www.youtube.com/playlist?list=PLChFqDhIA0QA" target="_blank" rel="noopener noreferrer"><h3>Radha Tara Vina Mane Gamtu Nathi</h3><p>Original full-film release extended through a serialised parts playlist.</p><span class="open">Open parts playlist ↗</span></a>
 <a class="case04-title-card" href="https://www.youtube.com/show/VLPLN410dBRfYpI?sbp=QAE%3D" target="_blank" rel="noopener noreferrer"><h3>Amar Prem</h3><p>Vikram Thakor catalogue title packaged as a parts-led return surface.</p><span class="open">Open YouTube series ↗</span></a>
-<a class="case04-title-card" href="https://www.youtube.com/show/VLPLL71y7D8EENc?sbb=QAE%3D" target="_blank" rel="noopener noreferrer"><h3>Mane Lai Dene Navrang Chundadi</h3><p>Same release pattern applied to another named Gujarati title.</p><span class="open">Open YouTube series ↗</span></a>
+<a class="case04-title-card" href="https://www.youtube.com/show/VLPLL71y7D8EENc?sbb=QAE%3D" target="_blank" rel="noopener noreferrer"><h3>Mane Lai Dene Navrang Chundadi</h3><p>The same release pattern applied to another named Gujarati title.</p><span class="open">Open YouTube series ↗</span></a>
 </div></section>
-<section class="section" id="evidence"><p class="section-label">Evidence</p><h2>How the plan appeared on each title</h2>
-<div class="case04-title-block"><h3>Rakhewal</h3><p>I used the YouTube analytics surface to review the full release and supporting outputs, then planned the next format around its viewing job.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/rakhewal-youtube-analytics.png" alt="Rakhewal YouTube analytics surface" loading="lazy"><figcaption>Rakhewal analytics surface used during the multi-format run.</figcaption></figure></div>
-<div class="case04-title-block"><h3>Radha Tara Vina Mane Gamtu Nathi</h3><p>The original full-film release and serialised parts playlist served different viewing moments. The playlist gave viewers a sequence they could return to.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original release compared with serialised re-release" loading="lazy"><figcaption>Original release and serialised re-release comparison.</figcaption></figure></div>
-<div class="case04-title-block"><h3>Amar Prem</h3><p>The parts sequence created another route into this Vikram Thakor title after its full-film release.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/a-a-ckg-p.png" alt="Amar Prem playlist and parts analytics surface" loading="lazy"><figcaption>Amar Prem playlist surface used while planning the parts run.</figcaption></figure></div>
-<div class="case04-title-block"><h3>Mane Lai Dene Navrang Chundadi</h3><p>The same parts-led pattern was used for this title. I am showing the title and its series link rather than implying a measured result without a dedicated analytics capture.</p><p><a href="https://www.youtube.com/show/VLPLL71y7D8EENc?sbb=QAE%3D" target="_blank" rel="noopener noreferrer">Open Mane Lai Dene on YouTube ↗</a></p></div>
+
+<section class="section" id="evidence"><p class="section-label">Evidence</p><h2>Selected proof from the title runs</h2>
+<div class="case04-evidence-grid">
+<article class="case04-evidence-card"><p class="case04-evidence-label">RAKHEWAL</p><p>I reviewed the full release and supporting outputs to plan the next format around its viewing job.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/rakhewal-youtube-analytics.png" alt="Rakhewal YouTube analytics surface" loading="lazy"><figcaption>Analytics surface used during the multi-format run.</figcaption></figure></article>
+<article class="case04-evidence-card"><p class="case04-evidence-label">RADHA TARA VINA MANE GAMTU NATHI</p><p>The original release and parts playlist served different viewing moments, with a sequence viewers could return to.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/radha-tara-original-vs-rerelease.png" alt="Radha Tara original release compared with serialised re-release" loading="lazy"><figcaption>Original release compared with the serialised re-release.</figcaption></figure></article>
+<article class="case04-evidence-card"><p class="case04-evidence-label">AMAR PREM</p><p>The parts sequence created another route into this Vikram Thakor title after its full-film release.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/a-a-ckg-p.png" alt="Amar Prem playlist and parts analytics surface" loading="lazy"><figcaption>Playlist surface used while planning the parts run.</figcaption></figure></article>
+<article class="case04-evidence-card case04-evidence-card--text"><p class="case04-evidence-label">MANE LAI DENE NAVRANG CHUNDADI</p><p>The same parts-led pattern was applied. I have included the series link rather than implying a measured result without a dedicated analytics capture.</p><a href="https://www.youtube.com/show/VLPLL71y7D8EENc?sbb=QAE%3D" target="_blank" rel="noopener noreferrer">Open YouTube series ↗</a></article>
+</div>
 </section>
-<section class="section" id="shorts-facebook"><p class="section-label">Shorts + Facebook</p><h2>Discovery on Shorts, audience-specific hooks on Facebook</h2>
-<p><strong>Shorts:</strong> I treated Shorts as a discovery surface, not a place to dump long cuts. The clips and hooks were planned to introduce titles and create a path toward longer viewing.</p>
-<figure class="figure"><a href="https://www.youtube.com/c/CinekornGujarati/shorts" target="_blank" rel="noopener noreferrer"><img class="zoom-trigger" src="../../media/cinekorn/cinekorngujaratishorts.png" alt="Cinekorn Gujarati Shorts channel" loading="lazy"></a><figcaption>Gujarati Shorts channel surface.</figcaption></figure>
-<figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/yt-gujarati-shorts.png" alt="Cinekorn Gujarati Shorts analytics" loading="lazy"><figcaption>Shorts analytics surface used to plan discovery packaging.</figcaption></figure>
-<p><strong>Facebook:</strong> I uploaded selected cuts with searchable titles and Facebook-specific metadata, not as clones of the YouTube full upload. The audience skewed toward Tier 2–3 cities and viewers roughly 30+. I wrote relatable hooks for that audience, which supported stronger click-through rate and impressions on that surface. Short and mid-length cuts were selected for Facebook's viewing context.</p>
-<figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/fb-earnings.png" alt="Cinekorn Gujarati Facebook earnings surface" loading="lazy"><figcaption>Facebook publishing and earnings context.</figcaption></figure>
-<figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/fb-top-formats.png" alt="Cinekorn Gujarati Facebook top formats" loading="lazy"><figcaption>Facebook format mix used when selecting social cuts.</figcaption></figure>
-<p>Instagram Reels remained a supporting distribution surface within the same plan.</p></section>
+
+<section class="section" id="shorts-facebook"><p class="section-label">Distribution surfaces</p><h2>Discovery and regional packaging</h2>
+<div class="case04-surface-grid">
+<article class="case04-surface-card"><p class="case04-evidence-label">YOUTUBE SHORTS</p><h3>Discovery, not long cuts republished vertically</h3><p>I treated Shorts as a discovery surface. Clips and hooks introduced titles and created a path toward longer viewing.</p><figure class="figure"><a href="https://www.youtube.com/c/CinekornGujarati/shorts" target="_blank" rel="noopener noreferrer"><img class="zoom-trigger" src="../../media/cinekorn/cinekorngujaratishorts.png" alt="Cinekorn Gujarati Shorts channel" loading="lazy"></a><figcaption>Gujarati Shorts channel surface.</figcaption></figure></article>
+<article class="case04-surface-card"><p class="case04-evidence-label">FACEBOOK</p><h3>Packaging for a distinct regional audience</h3><p>I used searchable titles and Facebook-specific metadata rather than cloning YouTube full uploads. The audience skewed toward Tier 2–3 cities and viewers roughly 30+. Relatable hooks supported stronger click-through rate and impressions on that surface.</p><figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/fb-top-formats.png" alt="Cinekorn Gujarati Facebook top formats" loading="lazy"><figcaption>Facebook format mix used when selecting social cuts.</figcaption></figure></article>
+</div>
+<p class="case04-reels-note">Instagram Reels remained a supporting distribution surface within the same release plan. Short and mid-length cuts were selected for Facebook's viewing context.</p>
+</section>
+
 <section class="section" id="channel-context"><p class="section-label">Channel-level context</p><h2>2026 channel totals, shown as context</h2>
-<p>The following Studio view is filtered to calendar year 2026. It describes the Gujarati channel during the same year as this work, not results personally generated by this case.</p>
-<figure class="figure"><img class="zoom-trigger" src="../../media/cinekorn/yt-gujarati.png" alt="Cinekorn Gujarati YouTube Studio analytics for calendar year 2026" loading="lazy"><figcaption>Calendar-year 2026 channel totals: 3.5Cr views, 58.8L watch hours, approximately $13K estimated revenue, and about 5.86L subscribers. These are channel-level totals, not personal attribution or lifetime results from this case.</figcaption></figure></section>
-<section class="section" id="results"><p class="section-label">Results</p><h2>A repeatable distribution system across four titles</h2>
-<p>The parts-led plan was applied across Rakhewal, Radha Tara Vina Mane Gamtu Nathi, Amar Prem, and Mane Lai Dene Navrang Chundadi. The evidence on this page shows the title and channel surfaces used to plan and review the work. The operating scope covered metadata, titles, parts and playlist planning, Shorts and social release planning, publishing, and analytics. The editor handled cuts only.</p>
-<p>Thumbnail tests and the Ventilator YouTube versus Facebook length comparison are in <a href="05-gujarati-platform-fit.html">Case 05</a>.</p></section>
+<p>This Studio view is filtered to calendar year 2026. It describes the Gujarati channel during the same year as this work, not results personally generated by this case.</p>
+<figure class="figure case04-channel-figure"><img class="zoom-trigger" src="../../media/cinekorn/yt-gujarati.png" alt="Cinekorn Gujarati YouTube Studio analytics for calendar year 2026" loading="lazy"><figcaption>Calendar-year 2026 channel totals: 3.5Cr views, 58.8L watch hours, approximately $13K estimated revenue, and about 5.86L subscribers. These are channel-level totals, not personal attribution or lifetime results from this case.</figcaption></figure></section>
+
+<section class="section" id="results"><p class="section-label">Results</p><h2>A repeatable system applied across four titles</h2>
+<ul class="case04-results-list"><li>Applied a parts-led release approach across Rakhewal, Radha Tara Vina Mane Gamtu Nathi, Amar Prem, and Mane Lai Dene Navrang Chundadi.</li><li>Planned each title across YouTube Parts, Shorts, Facebook, and Reels, with platform-specific packaging rather than one copied upload.</li><li>Ran the distribution workflow end to end; the editor handled cuts only.</li></ul>
+<p class="case04-case05-note">Thumbnail tests and the Ventilator YouTube versus Facebook length comparison are covered in <a href="05-gujarati-platform-fit.html">Case 05: Gujarati Platform Fit</a>.</p></section>
+
 <section class="section" id="takeaway"><p class="section-label">Takeaway</p><h2>Packaging is part of distribution strategy</h2><p>Format choice is not a post-upload afterthought. Planning the full release, parts, Shorts, and social cuts together gives each title a clearer role across the places its audience watches.</p></section>
 <nav class="page-nav nav-trio" aria-label="Case navigation"><a class="back" href="03-movies-catalog.html">← Prev</a><a class="back" href="index.html">Hub</a><a class="primary" href="05-gujarati-platform-fit.html">Next →</a></nav>
 </main>
